@@ -1,4 +1,4 @@
-# TinyLisp — Silver Haired Lisp
+# SILVER-HAIRED Lisp
 
 A lightweight and practical Lisp dialect where your Common Lisp experience transfers directly.  
 Powered by Java 25 virtual threads, it's ready to use simply by extracting a ZIP archive.
@@ -65,9 +65,9 @@ Provide a subset of Common Lisp implemented on Java that is far easier to learn 
 
 * Navigate to the installation directory:
 
-    Windows: Launch via winshl1021.ps
+    Windows: Launch via shlm.cmd
 
-    macOS: Run the shllog.sh and shlmac.sh  script
+    MacOS: Run the shlm.sh  script
 
 For more detailed syntax and current limitations, please refer to the 
 
